@@ -1,0 +1,34 @@
+{
+  "baseline_accuracy": 0.6429,
+  "finetuned_accuracy": 0.5357,
+  "improvement": -0.1071,
+  "test_set_size": 28,
+  "label_map": {
+    "analysis": 0,
+    "hot_take": 1,
+    "meta": 2
+  },
+  "model": "distilbert-base-uncased",
+  "baseline_per_class": {
+    "analysis": {"precision": 0.78, "recall": 0.58, "f1": 0.67, "support": 12},
+    "hot_take":  {"precision": 0.50, "recall": 0.80, "f1": 0.62, "support": 10},
+    "meta":      {"precision": 1.00, "recall": 0.50, "f1": 0.67, "support": 6}
+  },
+  "finetuned_per_class": {
+    "analysis": {"precision": 0.58, "recall": 0.58, "f1": 0.58, "support": 12},
+    "hot_take":  {"precision": 0.50, "recall": 0.80, "f1": 0.62, "support": 10},
+    "meta":      {"precision": 0.00, "recall": 0.00, "f1": 0.00, "support": 6}
+  },
+  "confusion_matrix": [
+    [7, 5, 0],
+    [2, 8, 0],
+    [3, 3, 0]
+  ],
+  "training": {
+    "epochs": 5,
+    "batch_size": 8,
+    "learning_rate": "3e-5",
+    "best_val_accuracy": 0.607,
+    "final_train_loss": 0.629
+  }
+}
